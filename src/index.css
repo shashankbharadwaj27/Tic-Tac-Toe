@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.primary-font{
+  font-family: "Shadows Into Light Two", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.secondary-font {
+  font-family: "Walter Turncoat", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
